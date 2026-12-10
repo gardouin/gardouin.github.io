@@ -7,6 +7,17 @@ is_french: true
 
 > Mes activités d'enseignement
 
+## Année 2026 - 2027
+
+**Systèmes d'information et programmation (CentraleSupélec)**<br>
+*1ère année cycle ingénieur* (🇫🇷)<br>
+Cours magistral de programmation orientée objet (1h30)<br>
+Architecture des ordinateurs, réseaux, sécurité, Git, programmation Python (bases, POO, TDD, Pandas) et bases de données, TDs et TPs (39h)
+
+**Projet "Vérification de réseaux de neurones" (ENSEIRB-MATMECA)**<br>
+*3ème année cycle ingénieur / M2* (🇫🇷)<br>
+Conception et encadrement d'un projet sur la vérification de réseaux de neurones, cours intégré (4h)
+
 ## Année 2025 - 2026
 
 **Advanced Programming (CentraleSupélec)**<br>
